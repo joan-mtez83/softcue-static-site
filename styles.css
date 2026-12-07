@@ -38,7 +38,7 @@ img, svg { display: block; }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 700; font-size: 18px; letter-spacing: -0.4px; }
 .brand:hover { text-decoration: none; }
-.mark { width: 30px; height: 30px; background: var(--accent); border-radius: 8px; display: grid; place-items: center; }
+.mark { width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--border); display: block; }
 .nav { display: flex; gap: 24px; align-items: center; }
 .nav a { color: var(--muted); font-size: 15px; font-weight: 500; }
 .nav a:hover { color: var(--text); text-decoration: none; }
