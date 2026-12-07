@@ -8,7 +8,7 @@ Files:
 - privacy.html   App Store "Privacy Policy URL"
 - terms.html     terms of use
 - styles.css, icon-64.png, icon-180.png (made from the app icon)
-- es/, pt/, fr/, de/, it/   the terms, privacy and support pages in each language.
+- es/, pt/, fr/, de/, it/   the home, terms, privacy and support pages in each language.
   English is at the root. The app opens softcue.app/<language>/<page>.html.
   A change to an English page must be made in all five translations too.
   Each translated page says the English version prevails.
