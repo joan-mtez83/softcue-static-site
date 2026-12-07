@@ -30,7 +30,7 @@ H = {
  photo_note="A script from a photo uses 3 rewrites.",
  price_note="Prices in US dollars. The App Store shows the price for your country.",
  w_title="Who it's for", w_h2="Solo creators who record alone and want to sound unscripted.",
- w_p="YouTubers, podcasters, coaches, people making client videos with no editor on the other side of the camera. If you have ever read a script on camera and hated how stiff you sounded, SoftCue is for you.",
+ w_p="YouTubers, podcasters, coaches, people making client videos that go out exactly as recorded, with no editing. If you have ever read a script on camera and hated how stiff you sounded, SoftCue is for you.",
 ),
 "es": dict(
  title="SoftCue — Teleprompter para creadores que quieren sonar como ellos mismos",
@@ -63,7 +63,7 @@ H = {
  photo_note="Un guion a partir de una foto usa 3 reescrituras.",
  price_note="Precios en dólares estadounidenses. El App Store muestra el precio de tu país.",
  w_title="Para quién es", w_h2="Creadores que graban solos y quieren sonar naturales.",
- w_p="YouTubers, podcasters, coaches, personas que graban videos para clientes sin un editor al otro lado de la cámara. Si alguna vez leíste un guion frente a la cámara y no te gustó lo rígido que sonabas, SoftCue es para ti.",
+ w_p="YouTubers, podcasters, coaches, personas que graban videos para clientes y los entregan tal como quedaron, sin edición. Si alguna vez leíste un guion frente a la cámara y no te gustó lo rígido que sonabas, SoftCue es para ti.",
 ),
 "pt": dict(
  title="SoftCue — Teleprompter para criadores que querem soar como eles mesmos",
@@ -96,7 +96,7 @@ H = {
  photo_note="Um roteiro a partir de uma foto usa 3 reescritas.",
  price_note="Preços em dólares americanos. A App Store mostra o preço do seu país.",
  w_title="Para quem é", w_h2="Criadores que gravam sozinhos e querem soar naturais.",
- w_p="YouTubers, podcasters, coaches, pessoas que gravam vídeos para clientes sem um editor do outro lado da câmera. Se você já leu um roteiro diante da câmera e não gostou de como soou travado, o SoftCue é para você.",
+ w_p="YouTubers, podcasters, coaches, pessoas que gravam vídeos para clientes e os entregam como foram gravados, sem edição. Se você já leu um roteiro diante da câmera e não gostou de como soou travado, o SoftCue é para você.",
 ),
 "fr": dict(
  title="SoftCue — Le téléprompteur des créateurs qui veulent rester naturels",
@@ -129,7 +129,7 @@ H = {
  photo_note="Un script créé à partir d’une photo utilise 3 réécritures.",
  price_note="Prix en dollars américains. L’App Store affiche le prix de votre pays.",
  w_title="Pour qui", w_h2="Les créateurs qui enregistrent seuls et veulent rester naturels.",
- w_p="Youtubeurs, podcasteurs, coachs, personnes qui tournent des vidéos pour leurs clients sans monteur de l’autre côté de la caméra. Si vous avez déjà lu un script face à la caméra et trouvé votre ton trop raide, SoftCue est fait pour vous.",
+ w_p="Youtubeurs, podcasteurs, coachs, personnes qui tournent des vidéos pour leurs clients et les livrent telles quelles, sans montage. Si vous avez déjà lu un script face à la caméra et trouvé votre ton trop raide, SoftCue est fait pour vous.",
 ),
 "de": dict(
  title="SoftCue – Teleprompter für Creator, die wie sie selbst klingen wollen",
@@ -162,7 +162,7 @@ H = {
  photo_note="Ein Skript aus einem Foto verbraucht 3 Umschreibungen.",
  price_note="Preise in US-Dollar. Der App Store zeigt den Preis für Ihr Land.",
  w_title="Für wen", w_h2="Creator, die allein aufnehmen und natürlich klingen wollen.",
- w_p="YouTuber, Podcaster, Coaches und alle, die Videos für Kunden drehen, ohne dass jemand hinter der Kamera steht. Wenn Sie schon einmal ein Skript vor der Kamera abgelesen haben und sich darüber geärgert haben, wie steif Sie klangen, ist SoftCue für Sie gemacht.",
+ w_p="YouTuber, Podcaster, Coaches und alle, die Videos für Kunden drehen und sie ungeschnitten weitergeben, so wie sie aufgenommen wurden. Wenn Sie schon einmal ein Skript vor der Kamera abgelesen haben und sich darüber geärgert haben, wie steif Sie klangen, ist SoftCue für Sie gemacht.",
 ),
 "it": dict(
  title="SoftCue — Il teleprompter per creator che vogliono restare naturali",
@@ -195,6 +195,6 @@ H = {
  photo_note="Uno script da una foto usa 3 riscritture.",
  price_note="Prezzi in dollari statunitensi. L’App Store mostra il prezzo per il paese dell’utente.",
  w_title="Per chi è", w_h2="Creator che registrano da soli e vogliono restare naturali.",
- w_p="YouTuber, podcaster, coach, chi realizza video per i clienti senza un montatore dall’altra parte della fotocamera. Per chi ha letto uno script davanti alla fotocamera e si è trovato troppo rigido, SoftCue è la risposta.",
+ w_p="YouTuber, podcaster, coach, chi realizza video per i clienti e li consegna così come sono, senza montaggio. Per chi ha letto uno script davanti alla fotocamera e si è trovato troppo rigido, SoftCue è la risposta.",
 ),
 }
