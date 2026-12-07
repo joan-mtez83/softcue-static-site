@@ -125,3 +125,8 @@ footer .links { display: flex; gap: 20px; }
   .grid, .pricing { grid-template-columns: 1fr; }
   .nav a:not(.cta) { display: none; }
 }
+
+/* Language switch in the footer of the terms, privacy and support pages. */
+footer .langs { display: flex; flex-wrap: wrap; gap: 8px 18px; width: 100%; }
+footer .langs span { color: var(--text, #fff); }
+.doc .translation-note { margin-bottom: 32px; }

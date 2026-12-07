@@ -8,6 +8,10 @@ Files:
 - privacy.html   App Store "Privacy Policy URL"
 - terms.html     terms of use
 - styles.css, favicon.svg
+- es/, pt/, fr/, de/, it/   the terms, privacy and support pages in each language.
+  English is at the root. The app opens softcue.app/<language>/<page>.html.
+  A change to an English page must be made in all five translations too.
+  Each translated page says the English version prevails.
 
 Deploy to Porkbun Static Hosting: upload every file in this folder to the
 web root via the Porkbun file browser or FTP. Or connect this folder as a
