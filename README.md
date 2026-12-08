@@ -1,13 +1,20 @@
 # softcue.app — static site
 
-Plain HTML/CSS. No build step.
+Plain HTML/CSS. Nothing to build before a deploy: the pages in this folder are the site.
+
+The pages are written by `site-gen/gen.py` from the texts in `site-gen/`. To change a
+text, edit it there in all six languages, run `python3 site-gen/gen.py`, and commit the
+result. Do not edit the generated pages by hand. `site-gen/` itself need not be uploaded.
 
 Files:
 - index.html     landing page
 - support.html   App Store "Support URL"
 - privacy.html   App Store "Privacy Policy URL"
 - terms.html     terms of use
-- styles.css, favicon.svg
+- styles.css, icon-64.png, icon-180.png (made from the app icon)
+- es/, pt/, fr/, de/, it/   the home, terms, privacy and support pages in each language.
+  English is at the root. The app opens softcue.app/<language>/<page>.html.
+  Each translated page says the English version prevails.
 
 Deploy to Porkbun Static Hosting: upload every file in this folder to the
 web root via the Porkbun file browser or FTP. Or connect this folder as a

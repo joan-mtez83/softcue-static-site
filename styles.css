@@ -38,7 +38,7 @@ img, svg { display: block; }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 700; font-size: 18px; letter-spacing: -0.4px; }
 .brand:hover { text-decoration: none; }
-.mark { width: 30px; height: 30px; background: var(--accent); border-radius: 8px; display: grid; place-items: center; }
+.mark { width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--border); display: block; }
 .nav { display: flex; gap: 24px; align-items: center; }
 .nav a { color: var(--muted); font-size: 15px; font-weight: 500; }
 .nav a:hover { color: var(--text); text-decoration: none; }
@@ -125,3 +125,14 @@ footer .links { display: flex; gap: 20px; }
   .grid, .pricing { grid-template-columns: 1fr; }
   .nav a:not(.cta) { display: none; }
 }
+
+/* Language switch in the footer of the terms, privacy and support pages. */
+footer .langs { display: flex; flex-wrap: wrap; gap: 8px 18px; width: 100%; }
+footer .langs span { color: var(--text, #fff); }
+.doc .translation-note { margin-bottom: 32px; }
+
+/* Home page: four feature cards, and the small notes under the prices. */
+.grid.grid-four { grid-template-columns: repeat(2, 1fr); }
+.price-note { color: var(--muted-2); font-size: 13px; margin: 14px 0 0; }
+.tier-row span:last-child { text-align: right; }
+@media (max-width: 820px) { .grid.grid-four { grid-template-columns: 1fr; } }
